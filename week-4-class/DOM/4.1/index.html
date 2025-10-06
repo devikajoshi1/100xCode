@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <script>
+    function populateDiv(){
+        const a = document.getElementById("firstnum").value;
+        const b = document.getElementById("secondnum").value;
+        const element = document.getElementById("finalsum");
+        element.innerHTML = parseInt(a) + parseInt(b)
+        console.log(element);
+
+    }
+   </script>
+</head>
+<body>
+    <input id="firstnum" type="text" placeholder="Enter first number"><br/><br/>
+    <input id="secondnum" type="text" placeholder="Enter second number"><br/><br/>
+    <button onclick="populateDiv()">Calculate sum </button><br/><br/>
+    <div id="finalsum"></div>
+
+</body>
+</html>
